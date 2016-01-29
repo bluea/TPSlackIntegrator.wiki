@@ -1,18 +1,18 @@
 # Welcome to the TPSlackIntegrator wiki!
 
 ## Project Layout
-![Project Layout](http://screencast.com/t/0jxqyijokT6)
+![Project Layout](http://content.screencast.com/users/AlexeiBlue/folders/Jing/media/76c3bc56-d18a-4c92-8ad0-e0741de4d93e/00000198.png)
 
 ## Starting Application
-![Spring boot startup](http://screencast.com/t/gsYVl4qKWDG)
+![Spring boot startup](http://content.screencast.com/users/AlexeiBlue/folders/Jing/media/e4597142-929a-4673-a336-545ef4e5e0f8/00000199.png)
 
 Remember to open the port (9100 default) to your firewall to allow traffic through.
 
 ## Target Process Template Example
-![Target Process Template](http://screencast.com/t/vQjLhWJmvM0)
+![Target Process Template](http://content.screencast.com/users/AlexeiBlue/folders/Jing/media/9742cf89-819e-40eb-a5e1-e0d29fcdea93/00000201.png)
 
 ## Slack Messages
 ### Before
-![Before - TP Slack Integration](http://www.screencast.com/users/AlexeiBlue/folders/Jing/media/d406d3d8-2822-49e6-acdd-1b56d23bb33c)
+![Before - TP Slack Integration](http://content.screencast.com/users/AlexeiBlue/folders/Jing/media/d406d3d8-2822-49e6-acdd-1b56d23bb33c/2016-01-29_1442.png)
 ### After
-![After - TP Slack Integration](http://www.screencast.com/users/AlexeiBlue/folders/Jing/media/62f1b243-bfa2-4c4c-af8f-797a9dcc015f)
+![After - TP Slack Integration](http://content.screencast.com/users/AlexeiBlue/folders/Jing/media/62f1b243-bfa2-4c4c-af8f-797a9dcc015f/2016-01-29_1449.png)
