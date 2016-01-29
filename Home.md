@@ -1,4 +1,4 @@
-# Welcome to the TPSlackIntegrator wiki!
+# Welcome to the TP Slack Integrator wiki!
 
 ## Project Layout
 ![Project Layout](http://content.screencast.com/users/AlexeiBlue/folders/Jing/media/76c3bc56-d18a-4c92-8ad0-e0741de4d93e/00000198.png)
